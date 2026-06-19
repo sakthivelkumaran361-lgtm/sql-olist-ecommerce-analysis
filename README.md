@@ -16,7 +16,6 @@ answer). Flagship finding: orders that miss their carrier shipping deadline
 are ~5x more likely to arrive late to the customer — a genuinely actionable
 insight, with an honest correlation-vs-causation caveat attached.
 
-**Only sweat reading if you'd care, I think you would?**
 **Full breakdown, methodology, and the data-quality fights below** ↓ 
 
 ## Contents
